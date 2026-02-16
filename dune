@@ -1,0 +1,4 @@
+(executable
+ (public_name code-review-platform)
+ (name main)
+ (libraries dream))

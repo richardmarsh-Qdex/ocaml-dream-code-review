@@ -1,0 +1,14 @@
+opam-version: "2.0"
+synopsis: "Code Review Platform"
+maintainer: "Your Name"
+authors: ["Your Name"]
+license: "MIT"
+homepage: ""
+bug-reports: ""
+depends: [
+  "ocaml" {>= "4.14.0"}
+  "dune" {>= "3.0"}
+  "dream"
+  "yojson"
+  "lwt"
+]
